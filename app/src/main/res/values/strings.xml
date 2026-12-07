@@ -5,6 +5,7 @@
     <string name="btn_lab02">Laborator 02 – Ciclul de viață</string>
     <string name="btn_lab03">Laborator 03 – Views</string>
     <string name="btn_lab04">Laborator 04 – Obiecte</string>
+    <string name="btn_lab05">Laborator 05 – ListView</string>
 
     <string name="lab02_titlu">Laborator 02 – Ciclul de viață</string>
     <string name="lab02_instructiuni">Deschide Logcat și filtrează după tag-ul CicluViata</string>
@@ -17,6 +18,7 @@
     <string name="lab02_btn_trimite">Trimite și închide</string>
     <string name="lab02_toast_raspuns">Mesaj primit din activitatea 3: %1$s</string>
     <string name="lab02_eroare_gol">Scrie un mesaj înainte</string>
+
     <string name="lab03_titlu">Laborator 03 – Views</string>
     <string name="lab03_coloana_stanga">Date</string>
     <string name="lab03_coloana_dreapta">Rezultat</string>
@@ -26,4 +28,26 @@
     <string name="lab03_rezultat_initial">Aici apare textul tău</string>
     <string name="lab03_toast_succes">Text actualizat!</string>
     <string name="lab03_eroare_gol">Câmpul nu poate fi gol</string>
+
+    <string name="lab05_adauga_nou">Adăugare element nou</string>
+    <string name="lab05_titlu_adaugare">Adăugare aparat foto</string>
+    <string name="lab05_hint_marca">Marca</string>
+    <string name="lab05_hint_rezolutie">Rezoluție (MP)</string>
+    <string name="lab05_cb_stabilizare">Stabilizare de imagine</string>
+    <string name="lab05_eticheta_tip">Tip aparat</string>
+    <string name="lab05_rb_dslr">DSLR</string>
+    <string name="lab05_rb_mirrorless">Mirrorless</string>
+    <string name="lab05_rb_compact">Compact</string>
+    <string name="lab05_eticheta_data">Data expirării garanției</string>
+    <string name="lab05_btn_salveaza">Salvează</string>
+    <string name="lab05_eroare_camp_gol">Câmp obligatoriu</string>
+    <string name="lab05_eroare_rezolutie">Introdu o rezoluție mai mare decât 0</string>
+    <string name="lab05_toast_adaugat">Aparat adăugat: %1$s</string>
+    <string name="lab05_dialog_titlu">Ștergere</string>
+    <string name="lab05_dialog_mesaj">Sigur vrei să ștergi elementul?</string>
+    <string name="lab05_da">Da</string>
+    <string name="lab05_nu">Nu</string>
+    <string name="lab05_toast_sters">Element șters</string>
+    <string name="lab05_titlu_detalii">Element selectat</string>
+    <string name="lab05_btn_inapoi">Înapoi</string>
 </resources>

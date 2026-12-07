@@ -13,6 +13,7 @@ import androidx.core.view.WindowInsetsCompat;
 import ro.ase.dam.lab02.Lab02Activity;
 import ro.ase.dam.lab03.ViewsActivity;
 import ro.ase.dam.lab04.Lab04Activity;
+import ro.ase.dam.lab05.Lab05Activity;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -38,5 +39,9 @@ public class MainActivity extends AppCompatActivity {
         Button btnLab04 = findViewById(R.id.btnLab04);
         btnLab04.setOnClickListener(view ->
                 startActivity(new Intent(this, Lab04Activity.class)));
+
+        Button btnLab05 = findViewById(R.id.btnLab05);
+        btnLab05.setOnClickListener(view ->
+                startActivity(new Intent(this, Lab05Activity.class)));
     }
 }
