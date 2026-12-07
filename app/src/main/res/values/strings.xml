@@ -7,6 +7,7 @@
     <string name="btn_lab04">Laborator 04 – Obiecte</string>
     <string name="btn_lab05">Laborator 05 – ListView</string>
     <string name="btn_lab06">Laborator 06 – Custom Adapter</string>
+    <string name="btn_lab07">Laborator 07 – Rețea și thread-uri</string>
 
     <string name="lab02_titlu">Laborator 02 – Ciclul de viață</string>
     <string name="lab02_instructiuni">Deschide Logcat și filtrează după tag-ul CicluViata</string>
@@ -58,4 +59,10 @@
     <string name="lab06_cu_stabilizare">Cu stabilizare</string>
     <string name="lab06_fara_stabilizare">Fără stabilizare</string>
     <string name="lab06_toast_modificat">Aparat modificat: %1$s</string>
+
+    <string name="lab07_text_initial">Apasă butonul pentru a descărca datele</string>
+    <string name="lab07_se_incarca">Se încarcă…</string>
+    <string name="lab07_btn_incarca">Încarcă datele</string>
+    <string name="lab07_descriere_imagine">Imagine descărcată</string>
+    <string name="lab07_eroare">Eroare la descărcare: %1$s</string>
 </resources>
