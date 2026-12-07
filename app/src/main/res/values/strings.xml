@@ -6,6 +6,7 @@
     <string name="btn_lab03">Laborator 03 – Views</string>
     <string name="btn_lab04">Laborator 04 – Obiecte</string>
     <string name="btn_lab05">Laborator 05 – ListView</string>
+    <string name="btn_lab06">Laborator 06 – Custom Adapter</string>
 
     <string name="lab02_titlu">Laborator 02 – Ciclul de viață</string>
     <string name="lab02_instructiuni">Deschide Logcat și filtrează după tag-ul CicluViata</string>
@@ -50,4 +51,11 @@
     <string name="lab05_toast_sters">Element șters</string>
     <string name="lab05_titlu_detalii">Element selectat</string>
     <string name="lab05_btn_inapoi">Înapoi</string>
+
+    <string name="lab06_titlu_modificare">Modificare aparat foto</string>
+    <string name="lab06_item_detalii">%1$s · %2$d MP</string>
+    <string name="lab06_item_garantie">Garanție până la %1$s</string>
+    <string name="lab06_cu_stabilizare">Cu stabilizare</string>
+    <string name="lab06_fara_stabilizare">Fără stabilizare</string>
+    <string name="lab06_toast_modificat">Aparat modificat: %1$s</string>
 </resources>
