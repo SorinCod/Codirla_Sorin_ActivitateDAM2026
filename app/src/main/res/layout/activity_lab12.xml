@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_CodirlaSorin"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    tools:context=".lab12.Lab12Activity">
+
+    <EditText
+        android:id="@+id/etText_CodirlaSorin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/lab12_hint_denumire"
+        android:inputType="text" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/etMin_CodirlaSorin"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="@string/lab12_hint_min"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etMax_CodirlaSorin"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="@string/lab12_hint_max"
+            android:inputType="number" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnToate_CodirlaSorin"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/lab12_btn_toate" />
+
+        <Button
+            android:id="@+id/btnDenumire_CodirlaSorin"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/lab12_btn_denumire" />
+
+        <Button
+            android:id="@+id/btnRezolutie_CodirlaSorin"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/lab12_btn_interval" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnAdauga_CodirlaSorin"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/lab12_btn_adauga" />
+
+        <Button
+            android:id="@+id/btnSterge_CodirlaSorin"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/lab12_btn_sterge" />
+
+        <Button
+            android:id="@+id/btnCreste_CodirlaSorin"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/lab12_btn_creste" />
+    </LinearLayout>
+
+    <ListView
+        android:id="@+id/lvAparate_CodirlaSorin"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

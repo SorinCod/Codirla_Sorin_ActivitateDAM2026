@@ -69,5 +69,11 @@
             android:layout_height="wrap_content"
             android:text="@string/btn_lab11" />
 
+        <Button
+            android:id="@+id/btnLab12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_lab12" />
+
     </LinearLayout>
 </ScrollView>
