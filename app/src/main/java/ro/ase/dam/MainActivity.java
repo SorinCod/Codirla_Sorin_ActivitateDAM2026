@@ -16,6 +16,7 @@ import ro.ase.dam.lab04.Lab04Activity;
 import ro.ase.dam.lab05.Lab05Activity;
 import ro.ase.dam.lab06.Lab06Activity;
 import ro.ase.dam.lab07.Lab07Activity;
+import ro.ase.dam.lab11.Lab11Activity;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -53,5 +54,9 @@ public class MainActivity extends AppCompatActivity {
         Button btnLab07 = findViewById(R.id.btnLab07);
         btnLab07.setOnClickListener(view ->
                 startActivity(new Intent(this, Lab07Activity.class)));
+
+        Button btnLab11 = findViewById(R.id.btnLab11);
+        btnLab11.setOnClickListener(view ->
+                startActivity(new Intent(this, Lab11Activity.class)));
     }
 }

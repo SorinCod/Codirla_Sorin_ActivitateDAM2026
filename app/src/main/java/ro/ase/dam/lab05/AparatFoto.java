@@ -5,13 +5,14 @@ import android.os.Parcelable;
 
 import androidx.annotation.NonNull;
 
+import java.io.Serializable;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Locale;
 
 import ro.ase.dam.lab04.TipAparat;
 
-public class AparatFoto implements Parcelable {
+public class AparatFoto implements Parcelable, Serializable {
 
     private String marca;
     private int rezolutieMP;

@@ -2,6 +2,7 @@ package ro.ase.dam.lab05;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.os.Parcelable;
 import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.ListView;
@@ -65,7 +66,7 @@ public class Lab05Activity extends AppCompatActivity {
 
         lvAparate.setOnItemClickListener((parent, view, position, id) -> {
             Intent intent = new Intent(this, DetaliiAparatActivity.class);
-            intent.putExtra("aparat", listaAparate.get(position));
+            intent.putExtra("aparat", (Parcelable) listaAparate.get(position));
             startActivity(intent);
         });
 

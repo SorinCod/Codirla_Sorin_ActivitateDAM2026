@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".lab11.SetariActivity">
+
+    <TextView
+        android:id="@+id/tvTitluSetari"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="@string/lab11_titlu_setari"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvEtichetaCuloare"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/lab11_eticheta_culoare"
+        android:textStyle="bold" />
+
+    <Spinner
+        android:id="@+id/spCuloare"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/lab11_culori" />
+
+    <TextView
+        android:id="@+id/tvEtichetaDimensiune"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/lab11_eticheta_dimensiune"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etDimensiune"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/lab11_hint_dimensiune"
+        android:inputType="number" />
+
+    <TextView
+        android:id="@+id/tvPrevizualizare"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/lab11_previzualizare" />
+
+    <Button
+        android:id="@+id/btnSalveazaSetari"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/lab11_btn_salveaza_setari" />
+
+</LinearLayout>

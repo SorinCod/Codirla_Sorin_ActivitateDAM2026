@@ -8,6 +8,7 @@
     <string name="btn_lab05">Laborator 05 – ListView</string>
     <string name="btn_lab06">Laborator 06 – Custom Adapter</string>
     <string name="btn_lab07">Laborator 07 – Rețea și thread-uri</string>
+    <string name="btn_lab11">Laborator 11 – Stocare</string>
 
     <string name="lab02_titlu">Laborator 02 – Ciclul de viață</string>
     <string name="lab02_instructiuni">Deschide Logcat și filtrează după tag-ul CicluViata</string>
@@ -65,4 +66,22 @@
     <string name="lab07_btn_incarca">Încarcă datele</string>
     <string name="lab07_descriere_imagine">Imagine descărcată</string>
     <string name="lab07_eroare">Eroare la descărcare: %1$s</string>
+
+    <string name="lab11_btn_setari">Setare preferințe</string>
+    <string name="lab11_titlu_setari">Setări text</string>
+    <string name="lab11_eticheta_culoare">Culoarea textului</string>
+    <string name="lab11_eticheta_dimensiune">Dimensiunea textului (sp)</string>
+    <string name="lab11_hint_dimensiune">ex. 18</string>
+    <string name="lab11_previzualizare">Așa va arăta textul</string>
+    <string name="lab11_btn_salveaza_setari">Salvează</string>
+    <string name="lab11_eroare_dimensiune">Introdu o dimensiune între 10 și 40</string>
+    <string name="lab11_toast_setari">Setările au fost salvate</string>
+    <string name="lab11_eroare_fisier">Eroare la fișier: %1$s</string>
+    <string-array name="lab11_culori">
+        <item>Negru</item>
+        <item>Roșu</item>
+        <item>Albastru</item>
+        <item>Verde</item>
+        <item>Magenta</item>
+    </string-array>
 </resources>
