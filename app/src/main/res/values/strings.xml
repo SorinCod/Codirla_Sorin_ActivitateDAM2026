@@ -8,6 +8,7 @@
     <string name="btn_lab05">Laborator 05 – ListView</string>
     <string name="btn_lab06">Laborator 06 – Custom Adapter</string>
     <string name="btn_lab07">Laborator 07 – Rețea și thread-uri</string>
+    <string name="btn_lab09">Laborator 09 – JSON</string>
     <string name="btn_lab11">Laborator 11 – Stocare</string>
     <string name="btn_lab12">Laborator 12 – Room</string>
 
@@ -67,6 +68,12 @@
     <string name="lab07_btn_incarca">Încarcă datele</string>
     <string name="lab07_descriere_imagine">Imagine descărcată</string>
     <string name="lab07_eroare">Eroare la descărcare: %1$s</string>
+
+    <string name="lab09_titlu">Aparate descărcate de pe endpoint</string>
+    <string name="lab09_btn_incarca">Încarcă aparatele</string>
+    <string name="lab09_lista_goala">Apasă butonul pentru a încărca aparatele</string>
+    <string name="lab09_toast_incarcate">Au fost încărcate %1$d aparate</string>
+    <string name="lab09_eroare">Eroare la încărcare: %1$s</string>
 
     <string name="lab11_btn_setari">Setare preferințe</string>
     <string name="lab11_titlu_setari">Setări text</string>
